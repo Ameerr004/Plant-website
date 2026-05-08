@@ -1,0 +1,40 @@
+/* Navbar Styles */
+.navbar {
+    background-color: #FCF9F3; /* Light background color for navbar */
+    color: #224229; /* Dark green text color */
+    padding: 10px 20px; /* Spacing inside the navbar */
+    display: flex;
+    justify-content: space-between; /* Space out logo and links */
+    align-items: center; /* Center items vertically */
+    position: sticky; /* Make navbar stick at the top */
+    top: 0;
+    z-index: 100; /* Ensure it stays above other elements */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow for better visibility */
+}
+
+/* Navbar Logo */
+.navbar .navbar-brand img {
+    width: 90px; /* Set the logo size */
+    height: auto;
+}
+
+/* Navbar Links */
+.nav-links {
+    display: flex;
+    align-items: center; /* Align links vertically */
+}
+
+.nav-links a {
+    color: #224229; /* Match navbar text color */
+    text-decoration: none; /* Remove underline from links */
+    margin: 0 15px; /* Add space between links */
+    transition: color 0.3s ease; /* Smooth hover effect */
+    font-size: 14px; /* Font size for links */
+}
+
+/* Navbar Icons */
+.nav-links i {
+    margin-right: 5px; /* Space between icon and text */
+    font-size: 16px; /* Adjust icon size */
+}
+

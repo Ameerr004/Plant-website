@@ -1,0 +1,68 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FCF9F3;
+    margin: 0;
+    padding: 0;
+}
+
+/* Sign Up Form Container */
+#signupForm {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    background-color: #fff;
+    text-align: center;
+    margin: 50px auto; /* Center the form */
+    margin-bottom: 150px;
+    margin-top: 50px;
+}
+
+/* Form Heading */
+#signupForm h2 {
+    color: #224229;
+    margin-bottom: 20px;
+}
+
+/* Form Labels */
+#signupForm label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+    color: #224229;
+}
+
+/* Form Inputs */
+#signupForm input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Submit Button */
+#signupForm button {
+    background-color: #224229;
+    color: #fff;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    width: calc(100% - 20px);
+}
+
+#signupForm button:hover {
+    background-color: #1A3324;
+}
+
+/* Switch to Login */
+.switch-page {
+    margin-top: 10px;
+}
+
+.switch-page a {
+    text-decoration: none;
+    color: #007bff;
+}

@@ -1,0 +1,102 @@
+/* Hero Section */
+.hero-section {
+    background-color: #224229;
+    padding: 60px 0;
+    color: white;
+}
+
+.hero-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-text {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.hero-description {
+    margin-top: 20px;
+    font-size: 1.2rem;
+}
+
+.stats {
+    margin-top: 30px;
+}
+
+.stat-item {
+    margin-bottom: 15px;
+}
+
+.stat-item h3 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.stat-item p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.plant-image {
+    max-width: 100%;
+    border-radius: 50%;
+}
+
+/* Featured Section */
+.featured-section {
+    padding: 60px 0;
+}
+
+.featured-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.featured-text {
+    flex: 1;
+    padding-left: 20px;
+}
+
+.featured-image {
+    flex: 1;
+}
+
+/* Additional Plants Section */
+.additional-plants {
+    background-color: #FCF9F3;
+    padding: 60px 0;
+}
+
+.plants {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.plant-card {
+    flex: 1;
+    max-width: 30%;
+    text-align: center;
+}
+
+.plant-card h4 {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
